@@ -661,6 +661,22 @@
         }
       ],
       "scheduleDraft": false
+    },
+    {
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "city": "Cologne",
+      "country": "Germany",
+      "countryCode": "",
+      "badge": "",
+      "note": "",
+      "time": "",
+      "venue": "",
+      "address": "",
+      "mapUrl": "",
+      "ticketUrl": "",
+      "scheduleDraft": false,
+      "schedule": []
     }
   ],
   "history": [
